@@ -1,0 +1,9 @@
+streamlit>=1.30
+pandas>=1.5
+numpy>=1.23
+# IMPORTANT: install the same scikit-learn version used to train the model
+# (check it with `python -c "import sklearn; print(sklearn.__version__)"` in your training environment,
+# then pin it here, e.g. scikit-learn==1.4.2).
+scikit-learn>=1.2
+joblib>=1.2
+requests>=2.28
